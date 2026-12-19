@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.yolo_config/
+runs/
+data/
+*.pt
+*.onnx
+*.zip
+*.docx
